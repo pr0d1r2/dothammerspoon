@@ -3,11 +3,10 @@
 local caffeine = hs.menubar.new()
 
 function setCaffeineDisplay(state)
-  local result
   if state then
-    result = caffeine:setIcon('caffeine-on.pdf')
+    caffeine:setTitle('☕')
   else
-    result = caffeine:setIcon('caffeine-off.pdf')
+    caffeine:setTitle('💤')
   end
 end
 
