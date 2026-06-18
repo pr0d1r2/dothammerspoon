@@ -1,5 +1,6 @@
 
 require "app_hotkeys"
+require "caffeine"
 require "prev_application"
 require "window_management"
 require "paste_by_typing"
